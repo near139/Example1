@@ -1,333 +1,649 @@
 ﻿<!doctype html>
-<html lang="ar" dir="rtl" class="scroll-smooth dark">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Authentic Store | أزياء رجالية عصرية</title>
+    <title>Authentic Store — Vestiaire masculin à Aïn Benian, Alger</title>
+    <meta
+      name="description"
+      content="Authentic Store — Boutique de vêtements, chaussures et accessoires pour homme à Aïn Benian, Alger. Pièces sélectionnées avec soin."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
     <link rel="preconnect" href="https://i.pinimg.com" crossorigin />
     <link
-      rel="preload"
-      as="image"
-      href="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&fm=webp&w=1024&q=75"
-      imagesrcset="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&fm=webp&w=640&q=75 640w, https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&fm=webp&w=1024&q=75 1024w, https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&fm=webp&w=1400&q=75 1400w"
-      imagesizes="100vw"
-      fetchpriority="high"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
     />
-  <link rel="stylesheet" href="styles/tailwind.css">
-  <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/main.css" />
+    <script>
+      (function () {
+        var saved = localStorage.getItem('authentic-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
   </head>
-  <body class="bg-obsidian text-offwhite antialiased">
-    <div class="min-h-screen flex flex-col">
-      <header class="sticky top-0 z-40 bg-obsidian/85 backdrop-blur-md border-b border-white/10">
-        <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
-          <a href="#" class="text-lg sm:text-2xl font-black tracking-tight text-offwhite shrink-0">
-            Authentic <span class="text-sand">Store</span>
-          </a>
-          <ul class="flex items-center gap-3.5 sm:gap-8 text-xs sm:text-base font-semibold text-offwhite/85">
-            <li><a href="#products" class="hover:text-terracotta transition-colors whitespace-nowrap">المنتجات</a></li>
-            <li><a href="#location" class="hover:text-terracotta transition-colors whitespace-nowrap">موقعنا</a></li>
-            <li><a href="#contact" class="hover:text-terracotta transition-colors whitespace-nowrap">تواصل</a></li>
-          </ul>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="skipLink">Aller au contenu principal</a>
+
+    <!-- HEADER -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand-mark" aria-label="Authentic Store — Accueil">
+          Authentic Store
+        </a>
+
+        <nav class="primary-nav" aria-label="Navigation principale">
+          <a href="#collections" data-i18n="navCollections">Collections</a>
+          <a href="#maison" data-i18n="navStory">La maison</a>
+          <a href="#boutique" data-i18n="navBoutique">Boutique</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
         </nav>
-      </header>
 
-      <main class="flex-1">
-        <section class="relative overflow-hidden min-h-[65vh] sm:min-h-[78vh] flex items-center">
-          <img
-            src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&fm=webp&w=1024&q=75"
-            srcset="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&fm=webp&w=640&q=75 640w, https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&fm=webp&w=1024&q=75 1024w, https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&fm=webp&w=1400&q=75 1400w"
-            sizes="100vw"
-            width="1400"
-            height="933"
-            fetchpriority="high"
-            decoding="async"
-            alt="إطلالة رجالية أنيقة من متجر Authentic Store"
-            referrerpolicy="no-referrer"
-            onerror="this.style.display='none';"
-            class="absolute inset-0 w-full h-full object-cover object-center"
-          />
-          <div
-            aria-hidden="true"
-            class="absolute inset-0 bg-gradient-to-l from-obsidian/95 via-obsidian/80 to-obsidian/45"
-          ></div>
-          <div
-            aria-hidden="true"
-            class="absolute -top-24 -left-24 w-72 sm:w-96 h-72 sm:h-96 rounded-full bg-gradient-to-br from-terracotta/25 via-sand/10 to-transparent blur-3xl pointer-events-none"
-          ></div>
-
-          <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-24 lg:py-28 w-full">
-            <div class="max-w-2xl space-y-5 sm:space-y-6">
-              <span class="inline-block px-3.5 sm:px-4 py-1.5 rounded-full bg-surfaceLight/90 border border-sand/30 text-sand text-xs sm:text-sm font-bold backdrop-blur-sm">
-                عين البنيان • الجزائر العاصمة
-              </span>
-              <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black leading-[1.15] text-offwhite">
-                أناقة رجالية
-                <span class="block text-terracotta">تليق بحضورك</span>
-              </h1>
-              <p class="text-sm sm:text-xl text-offwhite/80 max-w-xl font-medium">
-                تشكيلة مختارة بعناية من الملابس والأحذية والإكسسوارات الرجالية بخامات فاخرة وتصاميم عصرية.
-              </p>
-              <div class="pt-2">
-                <a
-                  href="#products"
-                  class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 sm:py-4 rounded-2xl bg-terracotta text-offwhite font-bold text-base sm:text-lg shadow-lg shadow-terracotta/30 hover:bg-sand hover:text-obsidian transition-colors duration-200"
-                >
-                  تسوق الآن
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="products" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20 lg:py-24">
-          <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
-            <div>
-              <h2 class="text-2xl sm:text-4xl font-black text-offwhite">أحدث المنتجات</h2>
-              <p class="text-sm sm:text-base text-offwhite/65 mt-2">قطع أساسية مصممة لإطلالة متكاملة كل يوم</p>
-            </div>
-            <div class="h-1 w-20 bg-terracotta rounded-full"></div>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Choisir la langue">
+            <button type="button" class="lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
+            <span class="lang-divider" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
           </div>
 
-          <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8"></div>
-        </section>
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Activer le mode sombre"
+            aria-pressed="false"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+          </button>
 
-        <section id="location" class="bg-surface border-y border-white/10 py-12 sm:py-20 lg:py-24">
-          <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="reveal mb-8 sm:mb-10">
-              <h2 class="text-2xl sm:text-4xl font-black text-offwhite">زورونا في متجرنا</h2>
-              <p class="text-sm sm:text-base text-offwhite/65 mt-2">نسعد باستقبالكم في قلب عين البنيان</p>
-            </div>
-
-            <div class="reveal grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-stretch">
-              <div class="lg:col-span-7 rounded-2xl overflow-hidden shadow-lg border border-white/10 min-h-[250px] sm:min-h-[340px] bg-[#121417] relative select-none">
-                <svg id="store-map-svg" viewBox="0 0 700 400" class="w-full h-full min-h-[250px] sm:min-h-[340px] transition-transform duration-300 ease-out origin-center">
-                  <defs>
-                    <radialGradient id="pinGlow" cx="50%" cy="50%" r="50%">
-                      <stop offset="0%" stop-color="#B5532F" stop-opacity="0.55" />
-                      <stop offset="100%" stop-color="#B5532F" stop-opacity="0" />
-                    </radialGradient>
-                  </defs>
-                  <rect width="700" height="400" fill="#121417" />
-                  <path d="M0,0 L700,0 L700,95 Q520,120 350,85 T0,110 Z" fill="#0c1926" />
-                  <text x="350" y="52" text-anchor="middle" fill="#4b6b8a" font-size="14" font-weight="700">البحر الأبيض المتوسط</text>
-                  <path d="M0,112 Q180,90 350,87 T700,97" fill="none" stroke="#C8B79A" stroke-width="3" stroke-opacity="0.45" />
-                  <g stroke="#262a30" stroke-width="2">
-                    <line x1="60" y1="120" x2="60" y2="400" />
-                    <line x1="150" y1="105" x2="150" y2="400" />
-                    <line x1="250" y1="95" x2="250" y2="400" />
-                    <line x1="350" y1="90" x2="350" y2="400" stroke="#333840" stroke-width="4" />
-                    <line x1="460" y1="95" x2="460" y2="400" />
-                    <line x1="580" y1="102" x2="580" y2="400" />
-                    <line x1="0" y1="175" x2="700" y2="175" />
-                    <line x1="0" y1="240" x2="700" y2="240" stroke="#333840" stroke-width="4" />
-                    <line x1="0" y1="315" x2="700" y2="315" />
-                  </g>
-                  <text x="120" y="165" fill="#71767f" font-size="12">طريق الساحل</text>
-                  <text x="520" y="232" fill="#71767f" font-size="12">وسط عين البنيان</text>
-                  <text x="115" y="305" fill="#71767f" font-size="12">نحو الشراقة</text>
-                  <circle cx="350" cy="240" r="46" fill="url(#pinGlow)" />
-                  <a href="https://maps.app.goo.gl/qYjHXTYDT5zgR2n86" target="_blank" rel="noopener noreferrer">
-                    <g class="cursor-pointer">
-                      <path d="M350 198c-13.8 0-25 11.2-25 25 0 18.8 25 42 25 42s25-23.2 25-42c0-13.8-11.2-25-25-25z" fill="#B5532F" stroke="#F7F5F2" stroke-width="2" />
-                      <circle cx="350" cy="223" r="8" fill="#F7F5F2" />
-                      <rect x="265" y="156" width="170" height="32" rx="10" fill="#171717" stroke="#C8B79A" stroke-opacity="0.6" />
-                      <text x="350" y="177" text-anchor="middle" fill="#F7F5F2" font-size="13" font-weight="800">Authentic Store</text>
-                    </g>
-                  </a>
-                </svg>
-                <div class="absolute bottom-3 left-3 flex flex-col gap-1.5 z-10">
-                  <button type="button" id="map-zoom-in" aria-label="تكبير" class="w-9 h-9 rounded-lg bg-surface/90 border border-white/15 text-offwhite font-bold hover:bg-terracotta transition-colors cursor-pointer">+</button>
-                  <button type="button" id="map-zoom-out" aria-label="تصغير" class="w-9 h-9 rounded-lg bg-surface/90 border border-white/15 text-offwhite font-bold hover:bg-terracotta transition-colors cursor-pointer">-</button>
-                  <button type="button" id="map-reset" aria-label="إعادة ضبط" class="w-9 h-9 rounded-lg bg-surface/90 border border-white/15 text-sand text-xs font-bold hover:bg-terracotta hover:text-offwhite transition-colors cursor-pointer">↺</button>
-                </div>
-                <div class="absolute top-3 right-3 px-3 py-1.5 rounded-lg bg-surface/90 border border-white/10 text-xs text-sand font-semibold">
-                  36.7880° N, 2.9043° E
-                </div>
-              </div>
-
-              <div class="lg:col-span-5 bg-obsidian rounded-2xl p-6 sm:p-8 border border-white/10 shadow-lg flex flex-col justify-center gap-6">
-                <div>
-                  <h3 class="text-sm font-bold text-terracotta mb-1">العنوان</h3>
-                  <p class="text-lg font-bold text-offwhite">عين البنيان، الجزائر العاصمة (Authentic Store)</p>
-                </div>
-                <div>
-                  <h3 class="text-sm font-bold text-terracotta mb-1">رقم الهاتف</h3>
-                  <p class="text-lg font-bold text-offwhite" dir="ltr">+213 550 12 34 56</p>
-                </div>
-                <div>
-                  <h3 class="text-sm font-bold text-terracotta mb-1">أوقات العمل</h3>
-                  <p class="text-base font-semibold text-offwhite/85">السبت – الخميس: 09:30 صباحاً – 08:30 مساءً</p>
-                  <p class="text-base font-semibold text-offwhite/55 mt-1">الجمعة: 03:00 مساءً – 08:30 مساءً</p>
-                </div>
-                <a
-                  href="https://maps.app.goo.gl/qYjHXTYDT5zgR2n86"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-surfaceLight border border-white/15 text-sand font-semibold hover:bg-terracotta hover:text-offwhite hover:border-terracotta transition-colors"
-                >
-                  افتح الموقع في خرائط Google
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-      </main>
-
-      <footer id="contact" class="bg-obsidian border-t border-white/10 text-offwhite py-12">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div class="text-center sm:text-right">
-            <p class="text-2xl font-black tracking-tight">Authentic <span class="text-sand">Store</span></p>
-            <p class="text-sand/80 text-sm mt-1">أناقتك تبدأ من التفاصيل — عين البنيان، الجزائر</p>
-          </div>
-          <div class="flex items-center gap-4">
-            <a href="#contact" aria-label="إنستغرام" class="w-10 h-10 rounded-full bg-surfaceLight border border-white/10 hover:bg-terracotta flex items-center justify-center transition-colors">
-              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm9.65 1.5a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z" /></svg>
-            </a>
-            <a href="#contact" aria-label="فيسبوك" class="w-10 h-10 rounded-full bg-surfaceLight border border-white/10 hover:bg-terracotta flex items-center justify-center transition-colors">
-              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.56c0-.93.26-1.56 1.59-1.56h1.7V4.14c-.3-.04-1.3-.14-2.47-.14-2.44 0-4.12 1.49-4.12 4.23v2.37H7.44v3.2h2.76V22h3.3Z" /></svg>
-            </a>
-            <a href="#contact" aria-label="واتساب" class="w-10 h-10 rounded-full bg-surfaceLight border border-white/10 hover:bg-terracotta flex items-center justify-center transition-colors">
-              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.04 2a9.93 9.93 0 0 0-8.57 14.95L2 22l5.2-1.36A9.93 9.93 0 1 0 12.04 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.81.83-3.01-.2-.31a8.2 8.2 0 1 1 7 3.84Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.37-1.71c-.14-.25-.02-.38.1-.5.12-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.07-.11-.23-.17-.47-.29Z" /></svg>
-            </a>
-          </div>
-          <p class="text-xs sm:text-sm text-offwhite/50">© 2026 Authentic Store. جميع الحقوق محفوظة.</p>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
         </div>
-      </footer>
-    </div>
+      </div>
 
+      <!-- Mobile Drawer -->
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <nav aria-label="Navigation mobile">
+          <a href="#collections" data-i18n="navCollections">Collections</a>
+          <a href="#maison" data-i18n="navStory">La maison</a>
+          <a href="#boutique" data-i18n="navBoutique">Boutique</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="mobile-menu-meta">
+          <p data-i18n="mobileAddress">Aïn Benian, Alger</p>
+          <a href="https://wa.me/213550123456" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- HERO — Asymmetric Editorial Collage with Centered Oversized Headline -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-stage">
+          <!-- Asymmetric surrounding product collage -->
+          <figure class="collage-item collage-linen hero-enter" data-depth="0.03">
+            <button type="button" class="collage-trigger" data-product-id="1" aria-label="Découvrir Chemise en lin classique">
+              <img
+                src="https://i.pinimg.com/564x/62/5f/0e/625f0e138b881f38d6124033a2bf2167.jpg"
+                alt="Chemise en lin classique pour homme"
+                width="564"
+                height="752"
+                fetchpriority="high"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+              <figcaption class="collage-caption" data-i18n="heroCapLinen">Lin classique</figcaption>
+            </button>
+          </figure>
+
+          <figure class="collage-item collage-watch hero-enter" data-depth="-0.025">
+            <button type="button" class="collage-trigger" data-product-id="6" aria-label="Découvrir Montre en acier classique">
+              <img
+                src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&fm=webp&w=700&q=85"
+                alt="Montre bracelet en acier classique"
+                width="700"
+                height="875"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+              <figcaption class="collage-caption" data-i18n="heroCapWatch">Montre acier</figcaption>
+            </button>
+          </figure>
+
+          <figure class="collage-item collage-jacket hero-enter" data-depth="0.04">
+            <button type="button" class="collage-trigger" data-product-id="3" aria-label="Découvrir Veste en cuir">
+              <img
+                src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&fm=webp&w=900&q=85"
+                alt="Veste en cuir pour homme"
+                width="900"
+                height="1125"
+                fetchpriority="high"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+              <figcaption class="collage-caption" data-i18n="heroCapJacket">Veste en cuir</figcaption>
+            </button>
+          </figure>
+
+          <figure class="collage-item collage-chino hero-enter" data-depth="-0.03">
+            <button type="button" class="collage-trigger" data-product-id="2" aria-label="Découvrir Pantalon chino">
+              <img
+                src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&fm=webp&w=700&q=85"
+                alt="Pantalon chino élégant pour homme"
+                width="700"
+                height="875"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+              <figcaption class="collage-caption" data-i18n="heroCapChino">Chino tailleur</figcaption>
+            </button>
+          </figure>
+
+          <figure class="collage-item collage-shoes hero-enter" data-depth="0.02">
+            <button type="button" class="collage-trigger" data-product-id="5" aria-label="Découvrir Chaussures en cuir formelles">
+              <img
+                src="https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&fm=webp&w=700&q=85"
+                alt="Chaussures formelles en cuir pour homme"
+                width="700"
+                height="525"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+              <figcaption class="collage-caption" data-i18n="heroCapShoes">Cuir formel</figcaption>
+            </button>
+          </figure>
+
+          <!-- Centered Oversized Editorial Headline -->
+          <div class="hero-copy hero-enter">
+            <h1 id="hero-title" class="hero-headline" data-i18n="heroTitle">
+              L’allure juste,<br />pensée pour Alger
+            </h1>
+            <p class="hero-subtitle" data-i18n="heroSubtitle">
+              Vestiaire masculin sélectionné à Aïn Benian : coupes précises, matières naturelles et essentiels durables.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#collections" class="btn-primary" data-i18n="heroCta">Explorer les collections</a>
+              <a href="#boutique" class="btn-text" data-i18n="heroSecondary">Visiter la boutique</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLLECTIONS & EDITORIAL SHOWCASE -->
+      <section class="collections section-pad" id="collections" aria-labelledby="collections-title">
+        <div class="container">
+          <div class="section-header-split">
+            <div class="section-heading-block">
+              <h2 id="collections-title" class="section-title" data-i18n="collectionsTitle">Pièces sélectionnées</h2>
+              <p class="section-lead" data-i18n="collectionsLead">
+                Chaque pièce est choisie pour la tenue de sa matière, la justesse de sa coupe et sa facilité à se porter au quotidien comme en soirée.
+              </p>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filtrer les collections">
+              <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" data-i18n="filterAll">Tout</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="clothing" data-i18n="filterClothing">Vêtements</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="footwear" data-i18n="filterFootwear">Chaussures</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="accessories" data-i18n="filterAccessories">Accessoires</button>
+            </div>
+          </div>
+
+          <div class="editorial-grid" id="products-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- MAISON / BRAND STORY -->
+      <section class="maison section-pad" id="maison" aria-labelledby="maison-title">
+        <div class="container">
+          <div class="maison-grid">
+            <div class="maison-media">
+              <div class="maison-photo-main">
+                <img
+                  src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&fm=webp&w=1100&q=85"
+                  alt="Silhouette masculine en costume ajusté — Authentic Store"
+                  width="1100"
+                  height="733"
+                  loading="lazy"
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="maison-photo-inset">
+                <img
+                  src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&fm=webp&w=700&q=85"
+                  alt="Détail de coton essentiel"
+                  width="700"
+                  height="875"
+                  loading="lazy"
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </div>
+
+            <div class="maison-copy">
+              <h2 id="maison-title" class="section-title" data-i18n="storyTitle">
+                Une garde-robe construite sur la durée
+              </h2>
+              <p class="story-paragraph" data-i18n="storyP1">
+                Installé à Aïn Benian, Authentic Store rassemble un vestiaire masculin sobre et exigeant. Nous privilégions les textiles respirants adaptés au climat méditerranéen — lin lavé, coton épais, cuir structuré — dans des silhouettes faciles à associer.
+              </p>
+              <p class="story-paragraph" data-i18n="storyP2">
+                Pas d’accumulation ni de tendances éphémères : chaque sélection en boutique répond à une exigence simple de confort, de finition et d’allure naturelle.
+              </p>
+
+              <dl class="pillars-list">
+                <div class="pillar-item">
+                  <dt data-i18n="pillar1Title">Matières choisies</dt>
+                  <dd data-i18n="pillar1Desc">Lin, coton structuré et cuir sélectionnés pièce par pièce.</dd>
+                </div>
+                <div class="pillar-item">
+                  <dt data-i18n="pillar2Title">Conseil en boutique</dt>
+                  <dd data-i18n="pillar2Desc">Accueil et ajustement personnalisé à Aïn Benian.</dd>
+                </div>
+                <div class="pillar-item">
+                  <dt data-i18n="pillar3Title">Sélection limitée</dt>
+                  <dd data-i18n="pillar3Desc">Des essentiels renouvelés avec mesure au fil des saisons.</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOUTIQUE & INTERACTIVE MAP -->
+      <section class="boutique section-pad" id="boutique" aria-labelledby="boutique-title">
+        <div class="container">
+          <div class="section-header-single">
+            <h2 id="boutique-title" class="section-title" data-i18n="boutiqueTitle">Nous rendre visite</h2>
+            <p class="section-lead" data-i18n="boutiqueLead">
+              Retrouvez l’ensemble de la sélection en boutique au cœur d’Aïn Benian, à quelques minutes du littoral algérois.
+            </p>
+          </div>
+
+          <div class="boutique-grid">
+            <div class="map-frame">
+              <svg
+                id="store-map-svg"
+                viewBox="0 0 700 420"
+                class="store-map-svg"
+                role="img"
+                aria-label="Plan de situation Authentic Store à Aïn Benian, Alger"
+              >
+                <defs>
+                  <radialGradient id="pinHalo" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#2C4356" stop-opacity="0.32" />
+                    <stop offset="100%" stop-color="#2C4356" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <!-- Land -->
+                <rect width="700" height="420" fill="#EAE6DE" />
+                <!-- Mediterranean Sea -->
+                <path d="M0,0 L700,0 L700,104 Q520,130 350,92 T0,118 Z" fill="#CFD9DF" />
+                <text x="350" y="54" text-anchor="middle" fill="#466073" font-size="13" font-weight="500" letter-spacing="1.2" id="map-sea-label">
+                  Mer Méditerranée
+                </text>
+                <!-- Coastline -->
+                <path d="M0,120 Q180,96 350,94 T700,106" fill="none" stroke="#9BB0BF" stroke-width="2" />
+                <!-- Street grid -->
+                <g stroke="#D5CFC4" stroke-width="1.5">
+                  <line x1="65" y1="125" x2="65" y2="420" />
+                  <line x1="155" y1="112" x2="155" y2="420" />
+                  <line x1="255" y1="102" x2="255" y2="420" />
+                  <line x1="465" y1="104" x2="465" y2="420" />
+                  <line x1="585" y1="112" x2="585" y2="420" />
+                  <line x1="0" y1="182" x2="700" y2="182" />
+                  <line x1="0" y1="322" x2="700" y2="322" />
+                </g>
+                <!-- Main avenues -->
+                <g stroke="#FFFFFF" stroke-width="4.5">
+                  <line x1="350" y1="96" x2="350" y2="420" />
+                  <line x1="0" y1="248" x2="700" y2="248" />
+                </g>
+                <g stroke="#C6BFB3" stroke-width="1">
+                  <line x1="350" y1="96" x2="350" y2="420" />
+                  <line x1="0" y1="248" x2="700" y2="248" />
+                </g>
+                <!-- Labels -->
+                <text x="112" y="172" fill="#5C616B" font-size="11.5" id="map-coast-label">Route du littoral</text>
+                <text x="515" y="236" fill="#5C616B" font-size="11.5" id="map-center-label">Centre Aïn Benian</text>
+                <text x="112" y="312" fill="#5C616B" font-size="11.5" id="map-cheraga-label">Vers Chéraga</text>
+
+                <!-- Pin -->
+                <circle cx="350" cy="248" r="52" fill="url(#pinHalo)" />
+                <a href="https://maps.app.goo.gl/qYjHXTYDT5zgR2n86" target="_blank" rel="noopener noreferrer">
+                  <g class="map-pin">
+                    <path
+                      d="M350 202c-13.8 0-25 11.2-25 25 0 18.8 25 42 25 42s25-23.2 25-42c0-13.8-11.2-25-25-25z"
+                      fill="#181A1F"
+                      stroke="#F5F3EF"
+                      stroke-width="2"
+                    />
+                    <circle cx="350" cy="227" r="7" fill="#F5F3EF" />
+                    <rect x="268" y="158" width="164" height="32" fill="#181A1F" />
+                    <text x="350" y="179" text-anchor="middle" fill="#F5F3EF" font-size="12.5" font-weight="500">
+                      Authentic Store
+                    </text>
+                  </g>
+                </a>
+              </svg>
+
+              <div class="map-coords" aria-hidden="true">36.7880° N, 2.9043° E</div>
+              <div class="map-controls" role="group" aria-label="Contrôles de la carte">
+                <button type="button" id="map-zoom-in" aria-label="Zoom avant">+</button>
+                <button type="button" id="map-zoom-out" aria-label="Zoom arrière">−</button>
+                <button type="button" id="map-reset" aria-label="Réinitialiser la carte">↺</button>
+              </div>
+            </div>
+
+            <div class="boutique-details">
+              <div class="detail-group">
+                <h3 class="detail-label" data-i18n="addressLabel">Adresse</h3>
+                <p class="detail-value" data-i18n="addressValue">Aïn Benian, Alger, Algérie</p>
+              </div>
+
+              <div class="detail-group">
+                <h3 class="detail-label" data-i18n="phoneLabel">Téléphone</h3>
+                <p class="detail-value">
+                  <a href="tel:+213550123456">+213 550 12 34 56</a>
+                </p>
+              </div>
+
+              <div class="detail-group">
+                <h3 class="detail-label" data-i18n="hoursLabel">Horaires d’ouverture</h3>
+                <p class="detail-value" data-i18n="hoursWeek">Samedi – Jeudi : 09h30 – 20h30</p>
+                <p class="detail-sub" data-i18n="hoursFri">Vendredi : 15h00 – 20h30</p>
+              </div>
+
+              <a
+                href="https://maps.app.goo.gl/qYjHXTYDT5zgR2n86"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline"
+                data-i18n="openMaps"
+              >
+                Ouvrir dans Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT — Prominent WhatsApp & Instagram -->
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-intro">
+              <h2 id="contact-title" class="section-title" data-i18n="contactTitle">Échanger avec la boutique</h2>
+              <p class="section-lead" data-i18n="contactLead">
+                Pour vérifier la disponibilité d’une taille, connaître les arrivages ou demander conseil avant votre passage, contactez-nous directement sur WhatsApp ou Instagram.
+              </p>
+            </div>
+
+            <div class="contact-channels">
+              <a
+                href="https://wa.me/213550123456"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-card channel-whatsapp"
+              >
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                    <path d="M12.04 2a9.93 9.93 0 0 0-8.57 14.95L2 22l5.2-1.36A9.93 9.93 0 1 0 12.04 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.81.83-3.01-.2-.31a8.2 8.2 0 1 1 7 3.84Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.37-1.71c-.14-.25-.02-.38.1-.5.12-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.07-.11-.23-.17-.47-.29Z" />
+                  </svg>
+                </div>
+                <div class="channel-text">
+                  <span class="channel-name">WhatsApp</span>
+                  <span class="channel-handle">+213 550 12 34 56</span>
+                  <span class="channel-action" data-i18n="waAction">Écrire sur WhatsApp</span>
+                </div>
+              </a>
+
+              <a
+                href="https://www.instagram.com/authenticstore.dz/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-card channel-instagram"
+              >
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                    <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm9.65 1.5a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z" />
+                  </svg>
+                </div>
+                <div class="channel-text">
+                  <span class="channel-name">Instagram</span>
+                  <span class="channel-handle">@authenticstore.dz</span>
+                  <span class="channel-action" data-i18n="igAction">Voir les nouveautés</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <p class="footer-wordmark">Authentic Store</p>
+            <p class="footer-note" data-i18n="footerNote">
+              Vestiaire masculin contemporain — Aïn Benian, Alger.
+            </p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Navigation pied de page">
+            <a href="#collections" data-i18n="navCollections">Collections</a>
+            <a href="#maison" data-i18n="navStory">La maison</a>
+            <a href="#boutique" data-i18n="navBoutique">Boutique</a>
+            <a href="#contact" data-i18n="navContact">Contact</a>
+          </nav>
+
+          <div class="footer-social">
+            <a href="https://wa.me/213550123456" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="https://www.instagram.com/authenticstore.dz/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://maps.app.goo.gl/qYjHXTYDT5zgR2n86" target="_blank" rel="noopener noreferrer">Google Maps</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="copyright">© 2026 Authentic Store. Tous droits réservés.</p>
+          <p data-i18n="footerPlace">Aïn Benian, Alger</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- PRODUCT DETAIL POPUP (DISCOVER) -->
     <div
-      id="order-modal"
-      class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-3 sm:p-4"
+      class="modal-backdrop"
+      id="product-modal"
       role="dialog"
       aria-modal="true"
-      aria-labelledby="modal-title"
+      aria-labelledby="modal-product-title"
+      hidden
     >
-      <div class="modal-in bg-surface border border-white/15 rounded-2xl w-full max-w-lg max-h-[92vh] overflow-y-auto shadow-2xl">
-        <div class="sticky top-0 z-10 bg-surface flex items-center justify-between px-4 sm:px-6 py-4 border-b border-white/10">
-          <div>
-            <h3 id="modal-title" class="text-base sm:text-lg font-black text-offwhite">إتمام الطلب</h3>
-            <p id="modal-product-info" class="text-xs sm:text-sm text-sand font-semibold mt-0.5"></p>
-          </div>
-          <button
-            type="button"
-            id="close-modal-btn"
-            aria-label="إغلاق"
-            class="w-9 h-9 rounded-full bg-surfaceLight text-offwhite/70 hover:text-offwhite hover:bg-terracotta flex items-center justify-center transition-colors cursor-pointer text-xl leading-none shrink-0"
-          >
-            &times;
-          </button>
-        </div>
+      <div class="modal-dialog" role="document">
+        <button
+          type="button"
+          class="modal-close"
+          id="close-modal-btn"
+          aria-label="Fermer les détails"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
 
-        <form id="order-form" class="p-4 sm:p-6 space-y-4">
-          <div>
-            <label for="fullName" class="block text-sm font-semibold text-offwhite/85 mb-1.5">الاسم الكامل</label>
-            <input
-              id="fullName"
-              name="fullName"
-              type="text"
-              required
-              placeholder="مثال: أمين بن علي"
-              class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-offwhite placeholder-offwhite/35 focus:outline-none focus:border-terracotta transition-colors"
-            />
+        <div class="modal-grid">
+          <div class="modal-media">
+            <img id="modal-product-image" src="" alt="" decoding="async" referrerpolicy="no-referrer" />
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label for="wilaya" class="block text-sm font-semibold text-offwhite/85 mb-1.5">الولاية</label>
-              <select
-                id="wilaya"
-                name="wilaya"
-                required
-                class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-offwhite focus:outline-none focus:border-terracotta transition-colors"
+          <div class="modal-content">
+            <p class="modal-category" id="modal-product-category"></p>
+            <h3 class="modal-title" id="modal-product-title"></h3>
+            <p class="modal-price" id="modal-product-price"></p>
+            <p class="modal-description" id="modal-product-desc"></p>
+
+            <dl class="modal-specs" id="modal-product-specs"></dl>
+
+            <div class="modal-actions">
+              <button
+                type="button"
+                id="modal-order-btn"
+                class="btn-primary modal-cta"
+                data-i18n="orderNow"
               >
-                <option value="" disabled selected>اختر الولاية</option>
-              </select>
-            </div>
-            <div>
-              <label for="baladiya" class="block text-sm font-semibold text-offwhite/85 mb-1.5">البلدية</label>
-              <select
-                id="baladiya"
-                name="baladiya"
-                required
-                disabled
-                class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-offwhite focus:outline-none focus:border-terracotta transition-colors disabled:opacity-50"
+                Commander
+              </button>
+              <a
+                id="modal-whatsapp-link"
+                href="https://wa.me/213550123456"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline modal-cta"
+                data-i18n="modalWhatsapp"
               >
-                <option value="" disabled selected>اختر الولاية أولاً</option>
-              </select>
+                Demander sur WhatsApp
+              </a>
             </div>
           </div>
-
-          <div>
-            <label for="phone" class="block text-sm font-semibold text-offwhite/85 mb-1.5">رقم الهاتف</label>
-            <input
-              id="phone"
-              name="phone"
-              type="tel"
-              required
-              dir="ltr"
-              placeholder="0550 12 34 56"
-              class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-offwhite placeholder-offwhite/35 text-right focus:outline-none focus:border-terracotta transition-colors"
-            />
-          </div>
-
-          <div>
-            <span class="block text-sm font-semibold text-offwhite/85 mb-2">طريقة التوصيل</span>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <label class="cursor-pointer">
-                <input type="radio" name="delivery" value="توصيل لباب المنزل" checked class="peer sr-only" />
-                <div class="px-4 py-3 rounded-xl bg-obsidian border border-white/15 peer-checked:border-terracotta peer-checked:bg-terracotta/15 text-sm font-semibold text-center transition-all">
-                  توصيل لباب المنزل
-                </div>
-              </label>
-              <label class="cursor-pointer">
-                <input type="radio" name="delivery" value="توصيل لمكتب التوصيل" class="peer sr-only" />
-                <div class="px-4 py-3 rounded-xl bg-obsidian border border-white/15 peer-checked:border-terracotta peer-checked:bg-terracotta/15 text-sm font-semibold text-center transition-all">
-                  توصيل لمكتب التوصيل
-                </div>
-              </label>
-            </div>
-          </div>
-
-          <div id="home-address-group">
-            <label for="homeAddress" class="block text-sm font-semibold text-offwhite/85 mb-1.5">العنوان الدقيق للمنزل</label>
-            <input
-              id="homeAddress"
-              name="homeAddress"
-              type="text"
-              required
-              placeholder="مثال: حي 5 جويلية، عمارة ب، رقم 12"
-              class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-offwhite placeholder-offwhite/35 focus:outline-none focus:border-terracotta transition-colors"
-            />
-          </div>
-
-          <button
-            type="submit"
-            class="w-full py-3.5 px-6 rounded-xl bg-terracotta text-offwhite font-bold text-base hover:bg-sand hover:text-obsidian transition-colors duration-200 cursor-pointer mt-2"
-          >
-            تأكيد الطلب
-          </button>
-        </form>
-
-        <div id="order-success" class="hidden p-8 text-center space-y-4">
-          <div class="w-14 h-14 mx-auto rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
-            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-            </svg>
-          </div>
-          <h4 class="text-xl font-black text-offwhite">تم تسجيل طلبك بنجاح!</h4>
-          <p id="order-summary" class="text-sm text-offwhite/75 leading-relaxed"></p>
-          <button
-            type="button"
-            id="done-btn"
-            class="w-full py-3 px-6 rounded-xl bg-surfaceLight border border-white/15 text-offwhite font-semibold hover:bg-terracotta transition-colors cursor-pointer"
-          >
-            إغلاق
-          </button>
         </div>
       </div>
     </div>
 
-  <script src="scripts/main.js" defer></script>
+    <!-- ORDER NOW MODAL -->
+    <div
+      class="modal-backdrop"
+      id="order-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="order-modal-title"
+      hidden
+    >
+      <div class="modal-dialog order-dialog" role="document">
+        <button
+          type="button"
+          class="modal-close"
+          id="close-order-modal-btn"
+          aria-label="Fermer la fenêtre de commande"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+
+        <div class="order-modal-body">
+          <div class="order-header">
+            <h3 class="order-title" id="order-modal-title" data-i18n="orderTitle">Finaliser votre commande</h3>
+            <p class="order-summary-line" id="order-product-summary"></p>
+          </div>
+
+          <form id="order-form" class="order-form">
+            <div class="form-field">
+              <label for="order-fullname" data-i18n="labelFullName">Nom complet</label>
+              <input
+                type="text"
+                id="order-fullname"
+                name="fullName"
+                required
+                placeholder="Amine Benali"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="order-wilaya" data-i18n="labelWilaya">Wilaya</label>
+                <select id="order-wilaya" name="wilaya" required>
+                  <option value="" disabled selected data-i18n="selectWilaya">Choisir une wilaya</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="order-baladya" data-i18n="labelBaladya">Baladya (Commune)</label>
+                <select id="order-baladya" name="baladya" required disabled>
+                  <option value="" disabled selected data-i18n="selectWilayaFirst">Choisir la wilaya d’abord</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="order-phone" data-i18n="labelPhone">Numéro de téléphone</label>
+              <input
+                type="tel"
+                id="order-phone"
+                name="phone"
+                required
+                placeholder="0550 12 34 56"
+                autocomplete="tel"
+              />
+            </div>
+
+            <fieldset class="form-field delivery-fieldset">
+              <legend data-i18n="labelDelivery">Méthode de livraison</legend>
+              <div class="delivery-options">
+                <label class="delivery-option">
+                  <input type="radio" name="deliveryMethod" value="office" checked />
+                  <span class="delivery-card" data-i18n="deliveryOffice">Bureau de livraison (مكتب التوصيل)</span>
+                </label>
+                <label class="delivery-option">
+                  <input type="radio" name="deliveryMethod" value="home" />
+                  <span class="delivery-card" data-i18n="deliveryHome">À domicile (للمنزل)</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-field" id="home-address-field" hidden>
+              <label for="order-address" data-i18n="labelAddress">Adresse exacte du domicile</label>
+              <input
+                type="text"
+                id="order-address"
+                name="homeAddress"
+                placeholder="Cité, bâtiment, n° de porte..."
+              />
+            </div>
+
+            <button type="submit" class="btn-primary order-submit-btn" data-i18n="confirmOrder">
+              Confirmer la commande
+            </button>
+          </form>
+
+          <div class="order-success" id="order-success" hidden>
+            <div class="success-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <h4 class="success-title" data-i18n="orderSuccessTitle">Commande confirmée</h4>
+            <p class="success-text" id="order-success-details"></p>
+            <button type="button" class="btn-outline order-done-btn" id="order-done-btn" data-i18n="closeBtn">
+              Fermer
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="scripts/main.js" defer></script>
   </body>
 </html>
